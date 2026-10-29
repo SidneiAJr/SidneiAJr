@@ -29,6 +29,9 @@
   <a href="https://www.npmjs.com/~albertaodasmassa">
     <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
   </a>
+  <a href="https://substack.com/@albertao">
+    <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white"/>
+</a>
 </p>
 
 ---
