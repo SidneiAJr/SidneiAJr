@@ -1,3 +1,10 @@
+## GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=SidneiAJr&show_icons=true&theme=tokyonight&hide=issues&count_private=true" alt="Estatísticas do GitHub"/>
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=SidneiAJr&layout=compact&theme=tokyonight&hide=jupyter%20notebook&langs_count=8" alt="Linguagens mais usadas"/>
+</p>
+
 <h1 align="center">Sidnei Junior</h1>
 <h3 align="center">Desenvolvedor Backend · Java/Spring · TypeScript/Express · Ferramentas para devs</h3>
 
@@ -61,13 +68,6 @@ Monitoramento de níveis de rios em apoio à Defesa Civil do RS, com dados clim�
 | **Model to JSON/XML** | Gera schema de teste a partir de models e classes |
 | **Basic CRUD Generator** | Gera CRUD para Express, Spark, Slim e ASP.NET |
 | **Commit Generator** | Padroniza commits com Conventional Commits |
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=SidneiAJr&show_icons=true&theme=tokyonight&hide=issues&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=SidneiAJr&layout=compact&theme=tokyonight&hide=jupyter%20notebook&langs_count=8" alt="Linguagens mais usadas"/>
-</p>
 
 ---
 
