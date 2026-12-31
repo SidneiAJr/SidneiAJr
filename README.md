@@ -17,6 +17,13 @@ Meu foco é **Java/Spring Boot** e **TypeScript/Express**. Sou freelancer em des
 
 🎓 **Formação:** Análise e Desenvolvimento de Sistemas · Técnico em Desenvolvimento de Sistemas · Informática · Segurança da Informação
 
+## Stack
+
+**Principais:** Java · Spring Boot · TypeScript · Express · MySQL · Docker
+
+**Também uso:** React · Python · PHP · C# · Redis
+
+
 🎯 **Busco uma oportunidade como Dev Júnior** (remoto ou presencial no RS).
 
 ## Projeto em destaque
@@ -26,12 +33,6 @@ Meu foco é **Java/Spring Boot** e **TypeScript/Express**. Sou freelancer em des
 Aplicação fullstack de monitoramento de níveis de rios em apoio à Defesa Civil do RS, com dados climáticos em tempo real e simulação hidrológica.
 
 [Ver o projeto no ar](https://hydrorsweb.vercel.app/) · código-fonte privado
-
-## Stack
-
-**Principais:** Java · Spring Boot · TypeScript · Express · MySQL · Docker
-
-**Também uso:** React · Python · PHP · C# · Redis
 
 ## Extensões para VS Code (Albertool)
 
