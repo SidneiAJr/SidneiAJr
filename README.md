@@ -19,12 +19,19 @@ Meu foco é **Java/Spring Boot** e **TypeScript/Express**. Sou freelancer em des
 
 🎯 **Busco uma oportunidade como Dev Júnior** (remoto ou presencial no RS).
 
+## Cursos (Senac RS)
+
+| Curso | Carga horária |
+|-------|---------------|
+| Desenvolvimento Web Full Stack | 360h |
+| Desenvolvimento de Jogos | 360h |
+| JavaScript (3000ti) | — |
+
 ## Stack
 
 **Principais:** Java · Spring Boot · TypeScript · Express · MySQL · Docker
 
 **Também uso:** React · Python · PHP · C# · Redis
-
 
 ## Projeto em destaque
 
