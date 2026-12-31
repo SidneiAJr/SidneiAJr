@@ -11,7 +11,7 @@
 
 ## Sobre mim
 
-Desenvolvedor backend com foco em **Java/Spring Boot** e **TypeScript/Express**, com formação em Análise e Desenvolvimento de Sistemas, Segurança da Informação e Informática. Freelancer em desenvolvimento web e suporte técnico desde 2022.
+Desenvolvedor backend com foco em **Java/Spring Boot** e **TypeScript/Express**, com formação em Análise e Desenvolvimento de Sistemas, Segurança da Informação e Informática. Freelancer em desenvolvimento web e suporte técnico desde 2023.
 
 Crio ferramentas que facilitam a vida de outros devs, com extensões no VS Code Marketplace e pacotes no npm.
 
