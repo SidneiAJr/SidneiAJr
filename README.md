@@ -54,13 +54,10 @@ Aplicação fullstack de monitoramento de níveis de rios em apoio à Defesa Civ
 | **Basic CRUD Generator** | Gera CRUD para Express, Spark, Slim e ASP.NET |
 | **Commit Generator** | Padroniza commits com Conventional Commits |
 
-[Ver todas no Marketplace](https://marketplace.visualstudio.com/publishers/SidAlbertaodasmassa)
-
 ## Pacotes npm
 
 - **[constellation-cli-albertool](https://www.npmjs.com/package/constellation-cli-albertool)**: gerador de projetos (MVC, DDD, Clean, Hexagonal) para JS, TS, Java, PHP e C#.
 - **[albertool-basic](https://www.npmjs.com/package/albertool-basic)**: gerador de esqueleto de rotas CRUD para JS, TS, PHP e Java.
-- **Darkstar CLI** (alpha): CLI no estilo do Laravel.
 
 ---
 
