@@ -25,7 +25,6 @@ Meu foco é **Java/Spring Boot** e **TypeScript/Express**. Sou freelancer em des
 |-------|---------------|
 | Desenvolvimento Web Full Stack | 360h |
 | Desenvolvimento de Jogos | 360h |
-| JavaScript (3000ti) | — |
 
 ## Stack
 
