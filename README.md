@@ -25,10 +25,6 @@ Aplicação fullstack de monitoramento de níveis de rios em apoio à Defesa Civ
 
 [Ver o projeto no ar](https://hydrorsweb.vercel.app/) · código-fonte privado
 
-### Aurora (alpha)
-
-Biblioteca Java para migrations de banco de dados sem escrever arquivos `.sql`, com `migrate`, `skip` e `rollback`.
-
 ## Stack
 
 **Principais:** Java · Spring Boot · TypeScript · Express · MySQL · Docker
