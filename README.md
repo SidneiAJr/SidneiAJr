@@ -11,13 +11,15 @@
 
 ## Sobre mim
 
-Desenvolvedor backend com foco em **Java/Spring Boot** e **TypeScript/Express**, com formação em Análise e Desenvolvimento de Sistemas, Segurança da Informação e Informática. Freelancer em desenvolvimento web e suporte técnico desde 2023.
+Olá! Sou o Sidnei (Sid, ou Albertaodasmassa). Construo backends e ferramentas para ajudar outros devs: se um trabalho é repetitivo e chato, eu automatizo.
 
-Crio ferramentas que facilitam a vida de outros devs, com extensões no VS Code Marketplace e pacotes no npm.
+Meu foco é **Java/Spring Boot** e **TypeScript/Express**. Sou freelancer em desenvolvimento web e suporte técnico desde 2023.
+
+🎓 **Formação:** Análise e Desenvolvimento de Sistemas · Técnico em Desenvolvimento de Sistemas · Informática · Segurança da Informação
 
 🎯 **Busco uma oportunidade como Dev Júnior** (remoto ou presencial no RS).
 
-## Projetos em destaque
+## Projeto em destaque
 
 ### 🌊 HydroRS · Indicado à LatinoWare
 
@@ -35,11 +37,11 @@ Aplicação fullstack de monitoramento de níveis de rios em apoio à Defesa Civ
 
 | Extensão | O que faz |
 |----------|-----------|
+| **Constellation Project Creator** ⭐ | Cria a estrutura do backend (MVC, DDD, Clean, Hexagonal) sem montar pastas à mão. Uma das mais usadas |
 | **Cerberus** | Monitora servidor e rotas Express em tempo real na sidebar |
 | **Sentinel** | Detecta variáveis faltando no `.env` |
 | **DocGen** | Gera a documentação Markdown do projeto |
 | **Constructor** | Gera construtores, getters, setters e interfaces em 5 linguagens |
-| **Constellation Project Creator** | Cria a estrutura do projeto (MVC, DDD, Clean, Hexagonal) |
 | **SQL to Model** | Converte `CREATE TABLE` em entidade JPA, interface TS ou JS |
 | **Model to JSON/XML** | Gera schema de teste a partir de models e classes |
 | **Basic CRUD Generator** | Gera CRUD para Express, Spark, Slim e ASP.NET |
