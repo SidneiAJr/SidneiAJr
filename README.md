@@ -17,14 +17,14 @@ Meu foco é **Java/Spring Boot** e **TypeScript/Express**. Sou freelancer em des
 
 🎓 **Formação:** Análise e Desenvolvimento de Sistemas · Técnico em Desenvolvimento de Sistemas · Informática · Segurança da Informação
 
+🎯 **Busco uma oportunidade como Dev Júnior** (remoto ou presencial no RS).
+
 ## Stack
 
 **Principais:** Java · Spring Boot · TypeScript · Express · MySQL · Docker
 
 **Também uso:** React · Python · PHP · C# · Redis
 
-
-🎯 **Busco uma oportunidade como Dev Júnior** (remoto ou presencial no RS).
 
 ## Projeto em destaque
 
